@@ -1,0 +1,19 @@
+name: Prace
+version: 1.0.0
+main: pl.prace.PracePlugin
+api-version: '26.3'
+description: Prace, questy, poziomy i topka
+softdepend: [Vault, Essentials]
+
+commands:
+  praca:
+    description: Prace, questy i topka
+    usage: "/praca [wybierz <nazwa> | rzuc | questy | topka [nazwa] | holo [usun]]"
+    aliases: [prace]
+    permission: prace.uzywaj
+
+permissions:
+  prace.uzywaj:
+    default: true
+  prace.admin:
+    default: op
